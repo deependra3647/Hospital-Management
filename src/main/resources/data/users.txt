@@ -1,0 +1,7 @@
+admin,admin123,ADMIN
+doctor1,doc123,DOCTOR
+receptionist1,rec123,RECEPTIONIST
+Smith,123,DOCTOR
+John,123,DOCTOR
+Pankaj,123,DOCTOR
+Sneha,123,DOCTOR

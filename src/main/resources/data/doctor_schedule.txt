@@ -1,0 +1,4 @@
+Smith,Mon-Wed-Fri,11AM-5PM
+John,Tue-Thu-Sat,10AM-3PM
+Pankaj,Sat-Sun,1PM-5PM
+Sneha,Mon-Fri,11AM-3PM
